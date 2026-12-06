@@ -1,2 +1,3 @@
-export const API_URL = 'https://jobreco-api-njgi6c7muq-an.a.run.app';
-export const DEV_API_URL = 'http://localhost:8080';
+// 未設定なら同じオリジン（Vercel 上の Route Handler）を呼ぶ。
+// Cloud Run に戻すときだけ NEXT_PUBLIC_API_URL に元の URL を入れる。
+export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? '';
